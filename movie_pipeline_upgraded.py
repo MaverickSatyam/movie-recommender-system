@@ -1,6 +1,6 @@
 import pandas as pd
 import numpy as np
-import dotenv
+import os
 import pickle
 from tmdbv3api import TMDb, Movie, TV, Genre
 from sentence_transformers import SentenceTransformer
@@ -11,7 +11,7 @@ from tqdm import tqdm  # You may need to pip install tqdm
 # 1. TMDB API Setup
 # ----------------------------
 tmdb = TMDb()
-tmdb.api_key = dotenv.get_key(".env", "TMDB_API_KEY")
+tmdb.api_key = os.environ.get("TMDB_API_KEY")
 print(tmdb.api_key)
 if not tmdb.api_key:
     raise ValueError("TMDB_API_KEY environment variable not set")

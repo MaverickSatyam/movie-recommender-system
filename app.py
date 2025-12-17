@@ -1,4 +1,4 @@
-import dotenv
+import os
 import json
 import pandas as pd
 import numpy as np
@@ -12,7 +12,7 @@ from firebase_admin import credentials, firestore
 # ----------------------------
 # 1. Load Firebase Credentials
 # ----------------------------
-firebase_creds = dotenv.get_key(".env", "FIREBASE_CREDENTIALS")
+firebase_creds = os.environ.get("FIREBASE_CREDENTIALS")
 if not firebase_creds:
     raise ValueError("FIREBASE_CREDENTIALS environment variable not set")
 
