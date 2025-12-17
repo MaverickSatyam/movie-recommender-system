@@ -1,4 +1,3 @@
-import os
 import dotenv
 import json
 import pandas as pd
