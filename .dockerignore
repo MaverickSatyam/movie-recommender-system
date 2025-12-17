@@ -1,0 +1,11 @@
+# Ignore the specific folders you mentioned
+v1/
+v2/
+
+# Common Python/Development folders to always ignore
+__pycache__/
+*.pyc
+.git
+.gitignore
+venv/
+.env

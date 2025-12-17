@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+dotenv
+pandas
+numpy
+scikit-learn
+firebase-admin
+tmdbv3api
+sentence-transformers
+tqdm
